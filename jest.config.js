@@ -1,5 +1,5 @@
 export default {
   testEnvironment: "node",
   transform: {},
-  testTimeout: 30000
+  testTimeout: 30000,
 }
