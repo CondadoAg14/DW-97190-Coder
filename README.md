@@ -15,7 +15,7 @@ npm install
 
 # Variables entorno
 PORT=8080
-MONGO_URI=mongodb+srv://agusconda2:coder123@cluster0.qodws67.mongodb.net/?appName=Cluster0
+MONGO_URI=mongodb+srv://<usuario>:<contraseña>@cluster0.qodws67.mongodb.net/?appName=Cluster0
 
 # Ejecutar Proyecto
 npm run dev

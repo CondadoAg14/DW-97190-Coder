@@ -16,10 +16,14 @@ class AdoptionService {
 
     const user = await User.findById(uid)
 
+    if (!user) {
+      throw new Error("User not found")
+    }
+
     const pet = await Pet.findById(pid)
 
-    if (!user || !pet) {
-      throw new Error("User or pet not found")
+    if (!pet) {
+      throw new Error("Pet not found")
     }
 
     if (pet.adopted) {
